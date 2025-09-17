@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Pricing Component</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-900">
+  <section class="py-12">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-8">Our Pricing Plans</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white p-6 rounded-2xl shadow-md hover:shadow-xl transform hover:scale-105 transition">
+          <h3 class="text-xl font-semibold mb-2 text-center">Basic</h3>
+          <p class="text-center text-4xl font-bold mb-4">$9<span class="text-lg text-gray-500">/mo</span></p>
+          <ul class="space-y-2 mb-6">
+            <li class="flex items-center"><span class="text-green-500 mr-2">&#10004;</span> 5 Projects</li>
+            <li class="flex items-center"><span class="text-green-500 mr-2">&#10004;</span> Basic Support</li>
+            <li class="flex items-center"><span class="text-green-500 mr-2">&#10004;</span> Community Access</li>
+          </ul>
+          <button class="w-full bg-gray-200 hover:bg-gray-300 text-gray-800 py-2 rounded-lg font-semibold transition">Choose Plan</button>
+        </div>
+        <div class="bg-green-300 text-white p-6 rounded-2xl shadow-lg hover:shadow-2xl transform hover:scale-110 transition relative">
+          <span class="absolute top-0 right-0 bg-yellow-400 text-black text-xs px-3 py-1 rounded-bl-lg font-semibold">Most Popular</span>
+          <h3 class="text-xl font-semibold mb-2 text-center">Pro</h3>
+          <p class="text-center text-4xl font-bold mb-4">$29<span class="text-lg text-gray-200">/mo</span></p>
+          <ul class="space-y-2 mb-6">
+            <li class="flex items-center"><span class="mr-2">&#10004;</span> 20 Projects</li>
+            <li class="flex items-center"><span class="mr-2">&#10004;</span> Priority Support</li>
+            <li class="flex items-center"><span class="mr-2">&#10004;</span> Advanced Features</li>
+          </ul>
+          <button class="w-full bg-yellow-400 hover:bg-yellow-500 text-black py-2 rounded-lg font-semibold transition">Choose Plan</button>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-md hover:shadow-xl transform hover:scale-105 transition">
+          <h3 class="text-xl font-semibold mb-2 text-center">Premium</h3>
+          <p class="text-center text-4xl font-bold mb-4">$49<span class="text-lg text-gray-500">/mo</span></p>
+          <ul class="space-y-2 mb-6">
+            <li class="flex items-center"><span class="text-green-500 mr-2">&#10004;</span> Unlimited Projects</li>
+            <li class="flex items-center"><span class="text-green-500 mr-2">&#10004;</span> 24/7 Support</li>
+            <li class="flex items-center"><span class="text-green-500 mr-2">&#10004;</span> All Features</li>
+          </ul>
+          <button class="w-full bg-gray-200 hover:bg-gray-300 text-gray-800 py-2 rounded-lg font-semibold transition">Choose Plan</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
